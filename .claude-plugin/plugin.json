@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/Cuuper22/Manim-plugin",
   "repository": "https://github.com/Cuuper22/Manim-plugin",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["manim", "animation", "mathematics", "latex", "visualization", "video"],
   "mcpServers": {
     "manim-director": {

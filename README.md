@@ -282,4 +282,4 @@ python3 scripts/install.py --from-source --with-manim
 Scene files are executable Python: render projects you trust, and untrusted ones in a container or VM.
 See [docs/security.md](docs/security.md).
 
-MIT © Cuuper22
+[MITNC-1.0](LICENSE) © Cuuper22
